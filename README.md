@@ -5,3 +5,12 @@
 - Responsive design
 - Simple user interface
 - Easy navigation
+- ## Features
+
+- Responsive design
+- Simple user interface
+- Easy navigation
+
+## Status
+
+Currently under development.
