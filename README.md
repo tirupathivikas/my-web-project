@@ -14,3 +14,12 @@
 ## Status
 
 Currently under development.
+## Project Status
+
+Currently under development.
+
+## Next Steps
+
+- Build the main website
+- Improve the user interface
+- Add additional features
